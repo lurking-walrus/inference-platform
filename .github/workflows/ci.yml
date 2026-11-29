@@ -19,6 +19,9 @@ on:
   # free on a public repo and takes a few minutes; `push` keeps its filter.
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   manifests:
     name: Lint & validate manifests
