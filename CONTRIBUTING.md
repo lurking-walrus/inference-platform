@@ -26,8 +26,8 @@ project's license. Sign off every commit:
 git commit -s -m "fix: describe the change"
 ```
 
-This adds a `Signed-off-by: Your Name <your@email>` line. Pull requests with
-unsigned commits can't be merged.
+This adds a `Signed-off-by: Your Name <your@email>` line. We don't merge a
+pull request until every commit in it is signed off.
 
 ## License
 
@@ -37,5 +37,5 @@ allows it and you keep its notice; say so in the pull request.
 
 ---
 
-Standard text from the Lurking Walrus terms pack (terms-v0.1.0). Not reviewed
+Standard text from the Lurking Walrus terms pack (terms-v0.1.1). Not reviewed
 by a lawyer.
